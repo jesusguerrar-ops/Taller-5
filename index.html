@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Dragon Ball API</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <img src="./img/logo.png" alt="Dragon Ball API" class="logo">
+    <h1>The Dragon Ball API</h1>
+    <p class="subtitle">Listado de personajes (RF1) — Hasta Tenshinhan</p>
+  </header>
+
+  <main class="container">
+    <section id="characters" class="grid"></section>
+    <template id="card-tpl">
+      <article class="card">
+        <div class="thumb-wrap">
+          <img class="thumb" alt="" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="name"></h3>
+          <dl class="meta">
+            <div><dt>Race</dt><dd class="race"></dd></div>
+            <div><dt>Gender</dt><dd class="gender"></dd></div>
+            <div><dt>Base Ki</dt><dd class="ki"></dd></div>
+            <div><dt>Max Ki</dt><dd class="maxKi"></dd></div>
+            <div><dt>Affiliation</dt><dd class="affiliation"></dd></div>
+          </dl>
+          <button class="btn ver-btn" type="button">Ver detalle</button>
+        </div>
+      </article>
+    </template>
+    <div id="status" class="status"></div>
+  </main>
+
+  <footer class="app-footer">
+    <small>Consumiendo API pública de Dragon Ball (RF1 &amp; RF2)</small>
+  </footer>
+
+  <script src="./javascript/app.js"></script>
+</body>
+</html>
